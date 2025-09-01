@@ -1,6 +1,3 @@
-import com.sun.source.util.TaskEvent;
-import com.sun.source.util.TaskListener;
-
 import javax.swing.*;
 import java.awt.*;
 
